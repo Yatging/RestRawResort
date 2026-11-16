@@ -35,6 +35,11 @@ Journal content lives in [`content/news.json`](content/news.json). Add a new obj
 - If the real date is unknown, set `date` to `null` and use an honest label such as `Date not recorded`.
 - Commit and push to `main`; the GitHub Pages workflow deploys the update automatically.
 
+## Published documents
+
+- `assets/documents/restraw-level-design-2026.pdf`: the team's original 35-page Canva-exported Level Design presentation, published in the Journal on 16 November 2026. The original PDF is hosted locally so visitors do not need a Canva login. Its publication date does not imply the date of production.
+- Journal entries can include `href` for a linked title and optional `hrefLabel` for an explicit document link beneath the summary.
+
 ## Visual sources
 
 - `assets/hero-resort.png`: original AI-generated concept visualization created for this site.

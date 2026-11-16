@@ -92,6 +92,7 @@ const renderJournal = (filter = "all") => {
             <p class="journal-category">${escapeHtml(entry.eyebrow)}</p>
             <h3>${headline}</h3>
             <p>${escapeHtml(entry.summary)}</p>
+            ${entry.href && entry.hrefLabel ? `<a class="text-link" href="${escapeHtml(entry.href)}">${escapeHtml(entry.hrefLabel)} <span aria-hidden="true">↗</span></a>` : ""}
           </div>
           <div class="journal-tags" aria-label="Tags">${tags}</div>
         </article>`;

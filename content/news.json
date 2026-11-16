@@ -1,5 +1,17 @@
 [
   {
+    "id": "level-design-presentation-2026",
+    "date": "2026-11-16",
+    "dateLabel": "Published 16 November 2026",
+    "status": "completed",
+    "eyebrow": "Project presentation / Level design",
+    "title": "Level Design: a journey through Rest&Raw Resort",
+    "summary": "Explore our 35-page SM3612 Mixed Reality presentation by HUANG Yifei and ZHAO Xuehan. The illustrated document introduces the fictional island resort, its dining spaces and the cloud-world experience. Open the complete PDF, hosted directly on this website without a Canva login.",
+    "tags": ["Level Design", "Presentation", "PDF · 35 pages"],
+    "href": "assets/documents/restraw-level-design-2026.pdf",
+    "hrefLabel": "View full presentation (PDF · 66 MB)"
+  },
+  {
     "id": "technical-report-2026",
     "date": "2026-11-08",
     "dateLabel": "8 November 2026",
