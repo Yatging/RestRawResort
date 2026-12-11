@@ -31,7 +31,7 @@ Journal content lives in [`content/news.json`](content/news.json). Add a new obj
 }
 ```
 
-- Use `completed` or `planned` for `status`.
+- Use `completed`, `in-progress` or `planned` for `status`.
 - If the real date is unknown, set `date` to `null` and use an honest label such as `Date not recorded`.
 - Commit and push to `main`; the GitHub Pages workflow deploys the update automatically.
 
@@ -49,3 +49,7 @@ Journal content lives in [`content/news.json`](content/news.json). Add a new obj
 ## Deployment
 
 The workflow in `.github/workflows/pages.yml` deploys the repository root to GitHub Pages and requests first-run Pages enablement. If repository policy blocks automatic enablement, set **Settings → Pages → Build and deployment → Source** to **GitHub Actions**, then re-run the workflow.
+
+## December development record
+
+`development-december-2026.html` records 10–11 December work and its verification limits. Five unaltered user-supplied process photographs from the development conversation are stored in `assets/devlog-2026-12/`; captions mark unfinished Blueprint wiring and early fish placement. The final physics result is a written creator confirmation, not a new runtime photograph.

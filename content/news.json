@@ -1,5 +1,85 @@
 [
   {
+    "id": "catch-popup-in-progress",
+    "date": "2026-12-11",
+    "dateLabel": "11 December 2026",
+    "status": "in-progress",
+    "eyebrow": "Interface / Step 41",
+    "title": "A quieter field of view, still in progress",
+    "summary": "A one-second central catch total will replace the persistent corner count, with consecutive catches refreshing the timer. WBP_FishCatchPopup Designer work has started near TXT_CatchCount’s Is Variable setting; the logic and planned VRCamera World Space Widget are unfinished and untested.",
+    "tags": [
+      "UI redesign",
+      "In progress",
+      "Quest 3 pending"
+    ],
+    "href": "development-december-2026.html#ui",
+    "hrefLabel": "Read the illustrated development record"
+  },
+  {
+    "id": "kitchen-physics-verified",
+    "date": "2026-12-11",
+    "dateLabel": "11 December 2026",
+    "status": "completed",
+    "eyebrow": "Debugging / Steps 37–39.2",
+    "title": "The cloud catch reaches the kitchen",
+    "summary": "Cross-map catch records now generate the corresponding fish in the kitchen. Fixing a zero KitchenScale restored visibility; size, counter placement and grid direction were adjusted. Simple Collision, physics simulation and gravity now let fish fall onto the counter, as confirmed by the creator. Grip grabbing and cooking remain unfinished.",
+    "tags": [
+      "Persistence",
+      "KitchenScale fix",
+      "Physics"
+    ],
+    "href": "development-december-2026.html#kitchen",
+    "hrefLabel": "Read the illustrated development record"
+  },
+  {
+    "id": "island-merge-december",
+    "date": "2026-12-11",
+    "dateLabel": "11 December 2026",
+    "status": "completed",
+    "eyebrow": "Collaboration / Island integration",
+    "title": "Two workstreams, one island",
+    "summary": "The partner’s furnished island was merged through two UE Migrate passes: protect existing assets first, then replace the island map. The creator confirmed a successful merge and working teleportation; the kitchen spawner was placed in the new scene.",
+    "tags": [
+      "Teamwork",
+      "Migrate",
+      "Island"
+    ],
+    "href": "development-december-2026.html#merge",
+    "hrefLabel": "Read the illustrated development record"
+  },
+  {
+    "id": "quest-and-kitchen-next",
+    "date": "2026-12-11",
+    "dateLabel": "11 December 2026",
+    "status": "planned",
+    "eyebrow": "Next session / Interaction & validation",
+    "title": "Return to the kitchen, then test in VR",
+    "summary": "Next: finish the popup, inspect TP_CloudReturn / ReturningFromCloud for a kitchen return point, verify launcher and hand tracking on Quest 3, complete two-handed Grip interactions and cooking, then run final tests and package. The camera-lock symptom in ordinary Play remains unresolved.",
+    "tags": [
+      "Return point",
+      "VR Preview",
+      "Grab & cook"
+    ],
+    "href": "development-december-2026.html#next",
+    "hrefLabel": "Read the illustrated development record"
+  },
+  {
+    "id": "four-species-catch-records",
+    "date": "2026-12-10",
+    "dateLabel": "10 December 2026",
+    "status": "completed",
+    "eyebrow": "Fish systems / Steps 35–38",
+    "title": "Four species and a record of every catch",
+    "summary": "Random generation passed testing for Whale, Fish01, Fish02 and Fish04; Fish03 was removed after model problems. CaughtFishIDs and the kitchen actor/spawner Blueprints were built, with kitchen runtime verification deferred until 11 December. New launcher and net-projectile assets were prepared, and launcher model replacement was confirmed.",
+    "tags": [
+      "Data Table",
+      "Random spawning",
+      "Blueprints"
+    ],
+    "href": "development-december-2026.html#fish",
+    "hrefLabel": "Read the illustrated development record"
+  },
+  {
     "id": "level-design-presentation-2026",
     "date": "2026-11-16",
     "dateLabel": "Published 16 November 2026",
@@ -7,7 +87,11 @@
     "eyebrow": "Project presentation / Level design",
     "title": "Level Design: a journey through Rest&Raw Resort",
     "summary": "Explore our 35-page SM3612 Mixed Reality presentation by HUANG Yifei and ZHAO Xuehan. The illustrated document introduces the fictional island resort, its dining spaces and the cloud-world experience. Open the complete PDF, hosted directly on this website without a Canva login.",
-    "tags": ["Level Design", "Presentation", "PDF · 35 pages"],
+    "tags": [
+      "Level Design",
+      "Presentation",
+      "PDF · 35 pages"
+    ],
     "href": "assets/documents/restraw-level-design-2026.pdf",
     "hrefLabel": "View full presentation (PDF · 66 MB)"
   },

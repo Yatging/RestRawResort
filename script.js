@@ -86,7 +86,7 @@ const renderJournal = (filter = "all") => {
         <article class="journal-entry" data-status="${escapeHtml(entry.status)}">
           <div>
             <time class="journal-date"${machineDate}>${escapeHtml(entry.dateLabel)}</time>
-            <span class="journal-status ${escapeHtml(entry.status)}">${escapeHtml(entry.status)}</span>
+            <span class="journal-status ${escapeHtml(entry.status)}">${escapeHtml(entry.status.replaceAll("-", " "))}</span>
           </div>
           <div>
             <p class="journal-category">${escapeHtml(entry.eyebrow)}</p>
