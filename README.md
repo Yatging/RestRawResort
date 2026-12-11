@@ -52,4 +52,6 @@ The workflow in `.github/workflows/pages.yml` deploys the repository root to Git
 
 ## December development record
 
-`development-december-2026.html` records 10–11 December work and its verification limits. Five unaltered user-supplied process photographs from the development conversation are stored in `assets/devlog-2026-12/`; captions mark unfinished Blueprint wiring and early fish placement. The final physics result is a written creator confirmation, not a new runtime photograph.
+`development-december-2026.html` records 10–12 December work and its verification limits. Eight unaltered user-supplied process photographs from the development conversation are stored in `assets/devlog-2026-12/`; captions mark unfinished Blueprint wiring and early fish placement. The final physics result is a written creator confirmation, not a new runtime photograph.
+
+The 12 December update incorporates the 11 December evening popup test and camera investigation, plus HUANG Yifei’s direct update that Leo is producing opening and transition animations in Blender. The popup count fix and Quest 3 tracking are not marked as verified.

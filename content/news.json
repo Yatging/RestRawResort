@@ -1,12 +1,42 @@
 [
   {
+    "id": "blender-opening-transitions",
+    "date": "2026-12-12",
+    "dateLabel": "12 December 2026",
+    "status": "in-progress",
+    "eyebrow": "Team production / Animation",
+    "title": "Leo brings the opening and transitions into motion",
+    "summary": "Leo (ZHAO Xuehan) is using Blender to create the game’s opening and transition animations alongside the Unreal gameplay work. Production is in progress; completion, export and in-game integration have not yet been confirmed.",
+    "tags": [
+      "Blender",
+      "Animation",
+      "Collaboration"
+    ],
+    "href": "development-december-2026.html#animation"
+  },
+  {
+    "id": "vr-eye-level-investigation",
+    "date": "2026-12-11",
+    "dateLabel": "11 December 2026 · Evening update",
+    "status": "in-progress",
+    "eyebrow": "VR debugging / Step 43",
+    "title": "Investigating camera height and tracking origin",
+    "summary": "A low viewpoint led to a manual camera move, after which the gun was no longer visible. The review proposed a capsule-base VROrigin, a zero-relative VRCamera and headset tracking; the available origin option is Local Floor. Configuration completion and Quest 3 verification remain pending.",
+    "tags": [
+      "VRCamera",
+      "Local Floor",
+      "Quest 3 pending"
+    ],
+    "href": "development-december-2026.html#tracking"
+  },
+  {
     "id": "catch-popup-in-progress",
     "date": "2026-12-11",
-    "dateLabel": "11 December 2026",
+    "dateLabel": "11 December 2026 · Evening update",
     "status": "in-progress",
     "eyebrow": "Interface / Step 41",
-    "title": "A quieter field of view, still in progress",
-    "summary": "A one-second central catch total will replace the persistent corner count, with consecutive catches refreshing the timer. WBP_FishCatchPopup Designer work has started near TXT_CatchCount’s Is Variable setting; the logic and planned VRCamera World Space Widget are unfinished and untested.",
+    "title": "The catch popup reaches testing",
+    "summary": "The central popup now appears in Play, but testing found a fixed zero count, small size and poor contrast against clouds. The count data wire was connected; UpdateCatchCount was then found to use Set Tool Tip Text instead of Text Block SetText. The correction and visual changes still await a successful retest.",
     "tags": [
       "UI redesign",
       "In progress",
