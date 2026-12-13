@@ -74,9 +74,9 @@
  <h1>From cloud catch<br>to <em>kitchen counter.</em></h1>
  <p>Rest&amp;Raw Resort · 余生鱼生店 · MR Class / SM3612<br>HUANG Yifei &amp; ZHAO Xuehan · Unreal Engine 5.7.4 · Meta Quest 3</p>
  <p>Four fish species now connect the cloud-world excursion to the island kitchen. This record follows the tested changes, the scene merge and the unfinished interaction work as of 12 December 2026.</p>
- <div class="doc-cta"><a href="#fish">Read the development record</a><a href="index.html#journal">All journal entries</a></div></section>
+ <div class="doc-cta"><a href="final.html">13 December · See the finished game ↗</a><a href="#fish">Read the earlier record</a><a href="index.html#journal">All journal entries</a></div></section>
  <main class="doc-main" id="doc-main"><div class="doc-content">
- <nav class="doc-toc" aria-label="On this page"><a href="#fish">Fish &amp; equipment</a><a href="#persistence">Catch records</a><a href="#merge">Team merge</a><a href="#kitchen">Kitchen &amp; physics</a><a href="#ui">UI in progress</a><a href="#tracking">VR tracking</a><a href="#animation">Animation</a><a href="#next">Next steps</a></nav>
+ <nav class="doc-toc" aria-label="On this page"><a href="#fish">Fish &amp; equipment</a><a href="#persistence">Catch records</a><a href="#merge">Team merge</a><a href="#kitchen">Kitchen &amp; physics</a><a href="#ui">UI in progress</a><a href="#tracking">VR tracking</a><a href="#animation">Animation</a><a href="#next">Original plan</a></nav>
  <section class="doc-section" id="fish"><span class="doc-label">10 December 2026 / Steps 35–36</span><h2>A more varied catch.</h2><div class="progress-copy">
  <p class="progress-status">Random species generation — tested</p>
  <p>The active fish set is now <code>Whale</code>, <code>Fish01</code>, <code>Fish02</code> and <code>Fish04</code>. <code>Fish03</code> was removed because its model was not working well. The non-consecutive IDs are retained.</p>
@@ -116,7 +116,8 @@
  <section class="doc-section" id="animation"><span class="doc-label">12 December 2026 / Team production</span><h2>Setting the scene in motion.</h2><div class="progress-copy"><p class="progress-status pending">Blender animation production — in progress</p>
  <p>Leo (ZHAO Xuehan) is working in Blender on the game’s opening and transition animations, in parallel with the Unreal gameplay and UI work. This production update was supplied by HUANG Yifei on 12 December.</p>
  <p>Animation completion, export and integration into the game have not yet been confirmed. No rendered footage, shot list or duration is claimed in this update.</p></div></section>
-<section class="doc-section" id="next"><span class="doc-label">As of 12 December 2026 / Next session</span><h2>The remaining thresholds.</h2><div class="progress-copy"><ul>
+<section class="doc-section" id="next"><span class="doc-label">As of 12 December 2026 / Next session</span><h2>The plan at the time.</h2><div class="progress-copy"><ul>
+ <li><a href="final.html"><u>13 December update · The kitchen return, Grip interactions and cooking station are now part of the finished game ↗</u></a></li>
  <li><strong>Step 41:</strong> replace the incorrect text-setting node, retest the count, improve size and contrast, then verify repeated catches and timer refresh.</li>
  <li><strong>Step 42:</strong> return from the clouds directly to the kitchen rather than the initial spawn. Inspect the older <code>TP_CloudReturn</code> / <code>ReturningFromCloud</code> logic before changing it. This is not yet implemented.</li>
  <li><strong>Step 43:</strong> apply and verify the proposed camera/tracking-origin corrections, then use Quest 3 VR Preview to check eye height, launcher pose, right-hand tracking and visible arm motion. Do not assume the camera-lock symptom will disappear on hardware.</li>

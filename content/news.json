@@ -1,5 +1,84 @@
 [
   {
+    "id": "final-project",
+    "date": "2026-12-13",
+    "dateLabel": "13 December 2026",
+    "status": "completed",
+    "eyebrow": "SM3612 / Final project",
+    "title": "From cloud to plate",
+    "summary": "The team has finished Rest&Raw Resort. A trip through the bath now ends with a dish made from your own catch. Leo delivered the Blender opening as an MP4, and Peter placed the cooking station at the island counter.",
+    "tags": [
+      "UE 5.7.4",
+      "VR",
+      "Blender"
+    ],
+    "href": "final.html",
+    "hrefLabel": "Explore the finished project"
+  },
+  {
+    "id": "recipe-station",
+    "date": "2026-12-13",
+    "dateLabel": "13 December 2026",
+    "status": "completed",
+    "eyebrow": "Kitchen / Step 40",
+    "title": "One trigger, two worlds",
+    "summary": "The right trigger casts a net in the clouds and activates the nearby cooking button on the island. The station validates each ingredient, creates a hidden dish and reveals the finished plate after half a second.",
+    "tags": [
+      "Blueprints",
+      "Inventory",
+      "Sashimi"
+    ],
+    "href": "final.html#blueprints",
+    "hrefLabel": "Inspect five Blueprint captures"
+  },
+  {
+    "id": "web-presentation",
+    "date": "2026-12-13",
+    "dateLabel": "13 December 2026",
+    "status": "completed",
+    "eyebrow": "Project archive / 35 slides",
+    "title": "The final presentation",
+    "summary": "The web edition pairs the original level studies with the four catch models, controller interactions, cooking logic, team credits and debugging notes.",
+    "tags": [
+      "SM3612",
+      "Web edition"
+    ],
+    "href": "presentation.html",
+    "hrefLabel": "Open the presentation"
+  },
+  {
+    "id": "grip-cooking",
+    "date": "2026-12-12",
+    "dateLabel": "12 December 2026",
+    "status": "completed",
+    "eyebrow": "Interaction / Steps 39–40",
+    "title": "A fish in each hand",
+    "summary": "Separate left and right Grip actions let players carry fish to the pot. The team chose a button so players can change the ingredients before cooking. Each plate accepts one to four portions.",
+    "tags": [
+      "Grip",
+      "Physics",
+      "Cooking"
+    ],
+    "href": "final.html#kitchen",
+    "hrefLabel": "Compare the plate layouts"
+  },
+  {
+    "id": "dream-timing",
+    "date": "2026-12-12",
+    "dateLabel": "12 December 2026",
+    "status": "completed",
+    "eyebrow": "Cloud world / Steps 41–46",
+    "title": "The last ten seconds of a dream",
+    "summary": "The fixed minute became a random 40–70 seconds. A brief introduction and catch popup leave the view clear until the final countdown. Returning players now arrive in the kitchen, and the cloud instructions stay upstairs in the dream.",
+    "tags": [
+      "VR interface",
+      "Timer",
+      "Kitchen return"
+    ],
+    "href": "final.html#cloud",
+    "hrefLabel": "See the timing and species"
+  },
+  {
     "id": "blender-opening-transitions",
     "date": "2026-12-12",
     "dateLabel": "12 December 2026",

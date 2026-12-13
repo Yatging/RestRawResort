@@ -1,0 +1,82 @@
+<!doctype html>
+<html lang="en"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>From cloud to plate · Rest&amp;Raw Resort</title>
+<meta name="description" content="Explore the finished VR project by HUANG Yifei and ZHAO Xuehan. Catch fish in the clouds, return to an island kitchen and prepare a sashimi platter.">
+<meta name="theme-color" content="#071a22">
+<link rel="icon" href="assets/favicon.svg"><link rel="stylesheet" href="styles.css"><link rel="stylesheet" href="final.css">
+</head><body class="exhibit">
+<header><a href="index.html" class="word"><img src="assets/rr-mark.svg" width="44" height="44" alt="">Rest&amp;Raw Resort</a><nav><a href="#journey">Experience</a><a href="#blueprints">Blueprints</a><a href="presentation.html">Presentation ↗</a></nav></header>
+<main>
+<section class="cover">
+<div><p class="eyebrow">SM3612 / Final project · 13 December 2026</p>
+<h1>From cloud<br>to <em>plate.</em></h1>
+<p>Fall asleep in a seaside bath. Cast a net in the clouds. When you wake up, the fish you caught are waiting on the kitchen counter.</p>
+<a class="text-link" href="presentation.html">View the 35-slide presentation <span>↗</span></a></div>
+<figure><img fetchpriority="high" src="assets/final/cooking-station.webp" alt="Jade cooking vessel with resort monogram beside the button and a sashimi plate"><figcaption>Cooking station / Model preview</figcaption></figure>
+</section>
+<section class="block" id="journey">
+<p class="eyebrow">01 / The island and the dream</p>
+<h2>A different arrival each time.</h2>
+<div class="pair">
+<figure><img loading="lazy" src="assets/final/level-13-1.webp" alt="Timber pier on Skull Island"><figcaption>The pier / Unreal Engine</figcaption></figure>
+<div><h3>First visit</h3><p>A boat leaves you at the foot of a forest path. In the lobby, the aquarium and the whale skeleton give you a first glimpse of what swims above the island. Upstairs, the bath opens onto a sea of clouds.</p>
+<h3>After the dream</h3><p>The return trip takes you straight to the kitchen. Each entry in <code>CaughtFishIDs</code> becomes a physical fish on the counter. Catch the same species twice and you can pick up one in each hand.</p></div>
+</div>
+</section>
+<section class="dark" id="cloud"><div class="block">
+<p class="eyebrow light">02 / Cloud fishing · 12 December</p>
+<h2>Only the last ten seconds.</h2>
+<p class="lead">Each visit lasts a random 40–70 seconds. The fog moves, the fish drift and the timer stays out of sight until the dream is almost over.</p>
+<div class="species"><figure><img loading="lazy" src="assets/final/whale.webp" alt="Whale model"><figcaption>Whale</figcaption></figure>
+<figure><img loading="lazy" src="assets/final/fish_01.webp" alt="Fish01 model"><figcaption>Fish01</figcaption></figure>
+<figure><img loading="lazy" src="assets/final/fish_02.webp" alt="Fish02 model"><figcaption>Fish02</figcaption></figure>
+<figure><img loading="lazy" src="assets/final/fish_04.webp" alt="Fish04 model"><figcaption>Fish04</figcaption></figure></div>
+<p class="fine">Species previews · Whale from Free Stylized Whales on Fab and three fish from the project’s low-poly collection.</p>
+<div class="timing"><div><h3>On arrival</h3><p>A five-second prompt invites you to listen for fish in the mist and use the right trigger to cast a net.</p></div>
+<div><h3>After a catch</h3><p>The running count briefly appears in the centre of the view. Another catch restarts the one-second popup. The spawner sends a new fish into the clouds.</p></div>
+<div><h3>Before waking</h3><p>At ten seconds the countdown appears. We fixed a missing timer by hiding only its text. We also limited the introductory prompt to the cloud map so it stays out of the kitchen.</p></div></div>
+</div></section>
+<section class="block" id="kitchen"><p class="eyebrow">03 / The kitchen · 12–13 December</p>
+<h2>What will you serve?</h2>
+<div class="pair">
+<div><h3>Choose the catch</h3><p>Squeeze Grip with either hand near a fish, lift it and release it over the vessel. The left and right hands track their fish separately. Letting go restores gravity and collision.</p>
+<h3>Make the dish</h3><p>Drop in one to four fish. Bring the right hand to the button and squeeze the trigger. The rim glows gold, then a plate appears on the tray.</p>
+<p>Each species selects its own sashimi mesh. The number of portions sets the layout. A third portion moves to the front, while four fill a two-by-two arrangement.</p></div>
+<div><figure><img id="dish" loading="lazy" src="assets/final/four.webp" alt="Four portions arranged on a plate"><figcaption id="dish-caption" aria-live="polite">Four portions / Model preview</figcaption></figure>
+<div class="samples" role="group" aria-label="Preview a serving size" hidden>
+<button type="button" data-file="single" aria-pressed="false">One portion</button><button type="button" data-file="double" aria-pressed="false">Two portions</button><button type="button" data-file="four" aria-pressed="true">Four portions</button>
+</div></div></div></section>
+<section class="block" id="blueprints"><p class="eyebrow">04 / Unreal Engine 5.7.4 · 12–13 December</p>
+<h2>Inside the cooking station.</h2>
+<p class="lead">We wanted players to choose when a dish was ready. Here is what happens between pressing the button and seeing the plate.</p>
+<p class="fine">Open a step to see the original Blueprint. Select the image for the full-size capture.</p>
+<details open><summary>01 &nbsp; One trigger, two actions</summary><p>The VR character reads the current map. In the clouds the right trigger casts a net. On the island it passes the hand position to the cooking station. The button responds only when the hand is inside its interaction zone.</p><a href="assets/final/hand-input.webp"><img loading="lazy" src="assets/final/hand-input.webp" alt="Open full Unreal Engine Blueprint capture for One trigger, two actions"></a></details>
+<details><summary>02 &nbsp; Which fish are in the pot?</summary><p>The station checks its ingredient zone for one to four kitchen fish. PendingFish keeps the actors to remove. PendingFishIDs keeps their species in the same order.</p><a href="assets/final/ingredients.webp"><img loading="lazy" src="assets/final/ingredients.webp" alt="Open full Unreal Engine Blueprint capture for Which fish are in the pot?"></a></details>
+<details><summary>03 &nbsp; Why two Fish01 need two entries</summary><p>PrepareInventory works on a copy of the catch list. For each ingredient it finds and removes one matching entry. If the second Fish01 is missing, the check stops and the original catch stays intact.</p><a href="assets/final/inventory.webp"><img loading="lazy" src="assets/final/inventory.webp" alt="Open full Unreal Engine Blueprint capture for Why two Fish01 need two entries"></a></details>
+<details><summary>04 &nbsp; Create a plate before spending the catch</summary><p>The station passes the species list to BP_SashimiDish and checks that the new dish exists. It keeps the plate hidden until the transformation finishes. A failed spawn leaves the ingredients in place.</p><a href="assets/final/spawn.webp"><img loading="lazy" src="assets/final/spawn.webp" alt="Open full Unreal Engine Blueprint capture for Create a plate before spending the catch"></a></details>
+<details><summary>05 &nbsp; Half a second of gold</summary><p>The station blocks a second press, lights the rim, updates the inventory and removes the fish. After 0.5 seconds it replaces the previous dish, reveals the new one and turns off the light.</p><a href="assets/final/reveal.webp"><img loading="lazy" src="assets/final/reveal.webp" alt="Open full Unreal Engine Blueprint capture for Half a second of gold"></a></details>
+</section>
+<section class="block" id="team"><p class="eyebrow">05 / Production · 13 December</p>
+<h2>Building the resort together.</h2>
+<div class="pair"><div><h3>HUANG Yifei · Peter</h3><p>Peter built the cloud fishing, VR interactions and kitchen Blueprints. He integrated the furnished island in two passes, preserving the gameplay assets before replacing the map.</p></div>
+<div><h3>ZHAO Xuehan · Leo</h3><p>Leo furnished the island and worked on the opening and transitions in Blender. He delivered the opening film as an MP4 while Peter placed the cooking station at the island counter.</p></div></div>
+<p class="record"><strong>13 December 2026 · Project complete</strong><br>The team finished the gameplay loop for Meta Quest 3. This web edition brings together Unreal development captures, environment studies and model previews. The opening film and installable build are not included in this edition.</p>
+<div class="related"><a class="text-link" href="presentation.html">Final presentation ↗</a><a class="text-link" href="development-december-2026.html">Earlier December journal ↗</a><a class="text-link" href="documentation.html">Technical report ↗</a></div>
+</section>
+</main>
+<footer><span>Rest&amp;Raw Resort · 余生鱼生店 · A fictional student VR project</span><a href="index.html#journal">Back to the journal ↑</a></footer>
+<script>
+const samples=document.querySelector('.samples');
+samples.hidden=false;
+samples.addEventListener('click',event=>{
+ const b=event.target.closest('button');
+ if(!b)return;
+ for(const item of samples.children)item.setAttribute('aria-pressed',String(item===b));
+ const dish=document.querySelector('#dish');
+ dish.src='assets/final/'+b.dataset.file+'.webp';
+ dish.alt=b.textContent+' on a sashimi plate';
+ document.querySelector('#dish-caption').textContent=b.textContent+' / Model preview';
+});
+</script>
+</body></html>

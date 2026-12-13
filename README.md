@@ -55,3 +55,11 @@ The workflow in `.github/workflows/pages.yml` deploys the repository root to Git
 `development-december-2026.html` records 10–12 December work and its verification limits. Eight unaltered user-supplied process photographs from the development conversation are stored in `assets/devlog-2026-12/`; captions mark unfinished Blueprint wiring and early fish placement. The final physics result is a written creator confirmation, not a new runtime photograph.
 
 The 12 December update incorporates the 11 December evening popup test and camera investigation, plus HUANG Yifei’s direct update that Leo is producing opening and transition animations in Blender. The popup count fix and Quest 3 tracking are not marked as verified.
+
+## Final project · 13 December 2026
+
+[Final showcase](final.html) covers the 12–13 December gameplay, kitchen and film milestones. Its expandable figures link to five original Blueprint screenshots. The earlier journal and November report preserve the status on their publication dates.
+
+[Final presentation](presentation.html) is a self-contained 35-slide web edition using local media and the site fonts. Pages 14, 16, 24 and 34 use development captures, location studies and model previews in place of the editable deck’s open media slots. Arrow keys, the page selector and URL fragments such as #p18 support navigation.
+
+The WebP previews in assets/final are derived from the team’s Level Design presentation and project model renders, including the Free Stylized Whales asset. The opening MP4, project sources and installable build are not part of the public site.
