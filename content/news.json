@@ -1,5 +1,21 @@
 [
   {
+    "id": "presentation-day-recovery",
+    "date": "2026-12-14",
+    "dateLabel": "14 December 2026",
+    "status": "completed",
+    "eyebrow": "Presentation day / Emergency repair",
+    "title": "The day the sky went black",
+    "summary": "On presentation day, the island sky went black and the Windows build crashed. We repaired 220 broken asset references. At our final presentation, we heard two suggestions for the island — make the route from the pier to the lobby clearer and give players more to interact with along the way.",
+    "tags": [
+      "Recovery",
+      "SM3612",
+      "Interaction"
+    ],
+    "href": "presentation-day.html",
+    "hrefLabel": "Read the repair notes and feedback"
+  },
+  {
     "id": "final-project",
     "date": "2026-12-13",
     "dateLabel": "13 December 2026",
