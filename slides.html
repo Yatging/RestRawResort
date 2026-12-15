@@ -1,0 +1,533 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Final presentation · Rest&amp;Raw Resort</title>
+<meta name="description" content="Explore the 37 pages of our SM3612 presentation, from the island landing to the Quest 3 playtest and original model library.">
+<link rel="icon" href="assets/rr-mark.svg">
+<link rel="stylesheet" href="styles.css">
+<style>
+body{background:var(--deep);color:var(--paper);scroll-padding:0}
+header,main,footer{width:min(93%,1280px);margin:auto}
+header,nav,.bar,footer,.identity{display:flex;align-items:center;gap:1.2rem}
+header,footer,.bar{justify-content:space-between;font-size:.87rem}
+header,footer{padding:1.15rem 0}
+.identity{font:500 1.3rem var(--serif);gap:.65rem}
+header{border-bottom:1px solid var(--white-line)}
+a:hover{text-decoration:underline;text-underline-offset:.25em}
+a:focus-visible,button:focus-visible,select:focus-visible{outline:3px solid var(--aqua);outline-offset:4px}
+main{display:grid;grid-template-columns:minmax(0,2.5fr) minmax(17rem,1fr);gap:clamp(1.6rem,3vw,3rem);align-items:start;margin-block:clamp(1.6rem,5vh,4rem)}
+figure{margin:0;min-width:0}
+#frame{width:100%;background:var(--deep-soft);touch-action:pan-y pinch-zoom;aspect-ratio:596/335;object-fit:contain}
+.bar{gap:.65rem;padding-top:1rem}
+button,select{padding:.65rem .8rem;border:1px solid #f1eee55e;border-radius:3px;background:var(--deep);color:var(--paper);cursor:pointer}
+button{flex:none}button:enabled:hover{background:var(--deep-soft)}button:disabled{opacity:.38;cursor:default}
+select{min-width:0;flex:1}
+#meter{height:3px;background:var(--aqua);transform-origin:left}
+#count{white-space:nowrap;font-variant-numeric:tabular-nums}
+#topic{color:var(--sand);font-size:.69rem;text-transform:uppercase;letter-spacing:.11em;margin:.2em 0 1rem}
+h1{font:500 clamp(1.85rem,2.55vw,2.8rem)/1.12 var(--serif);text-wrap:balance;margin:0 0 1.4rem}
+#copy{color:#d0ddd9;font-size:1rem;line-height:1.55}
+#copy p{margin:.6em 0;text-wrap:pretty}
+#copy .label{font-weight:600;color:var(--sand);font-size:.88rem;margin:1.1em 0 .15em}
+#target{color:var(--aqua);display:inline-block;margin-top:.8em}
+footer{border-top:1px solid var(--white-line);color:var(--sand);flex-wrap:wrap;gap:.75em}
+@media(max-width:900px){main{grid-template-columns:minmax(0,1fr);gap:1.6rem;margin-block:1.4rem}article{max-width:42rem}header{flex-wrap:wrap;gap:.6rem}nav{gap:1rem}.identity{font-size:1.1rem}header,footer{font-size:.8rem}.word{display:none}.bar{font-size:.8rem;gap:.45rem}button,select{padding:.65rem}button{min-width:44px}}
+@media(max-height:510px) and (orientation:landscape){main{grid-template-columns:58% 1fr;margin:1rem auto}header{padding:.5rem 0}.identity img{width:26px;height:26px}}
+</style>
+</head>
+<body>
+<header>
+<a class="identity" href="index.html"><img width="38" height="38" src="assets/rr-mark.svg" alt="">Rest&amp;Raw Resort</a>
+<nav aria-label="Presentation"><a href="index.html#journal">Journal</a><a href="presentation.html">Web edition</a><a href="https://www.canva.com/d/v6znogVRIBJELQy" target="_blank" rel="noopener noreferrer">Canva ↗</a></nav>
+</header>
+<main>
+<figure aria-label="SM3612 presentation">
+<img id="frame" src="assets/presentation-2026/page-01.png" alt="Rest and Raw Resort presentation cover">
+<div id="meter"></div>
+<div class="bar">
+<button id="prev" aria-label="Previous slide" disabled>←<span class="word"> Previous</span></button>
+<select id="picker" aria-label="Jump to a slide"></select>
+<output id="count" aria-live="polite">1 / 37</output>
+<button id="next" aria-label="Next slide"><span class="word">Next </span>→</button>
+</div>
+</figure>
+<article>
+<p id="topic">SM3612 / Final presentation</p>
+<h1 id="title">Rest&amp;Raw Resort</h1>
+<div id="copy"></div>
+<a id="target" href="assets.html">Explore the asset library ↗</a>
+<noscript><a href="presentation.html">Browse the original web edition</a></noscript>
+</article>
+</main>
+<footer><span>HUANG Yifei &amp; ZHAO Xuehan · December 2026</span><span>Static slide previews · Open Canva for motion and sound.</span></footer>
+<script>
+const slides = [
+  {
+    "topic": "SM3612 / Final presentation",
+    "title": "Rest&Raw Resort",
+    "rows": [
+      "余生鱼生店",
+      "HUANG Yifei (Peter) · ZHAO Xuehan (Leo)"
+    ],
+    "image": "assets/presentation-2026/page-01.png"
+  },
+  {
+    "topic": "Opening credits",
+    "title": "A VR game by HUANG Yifei and ZHAO Xuehan",
+    "rows": [
+      "The Rest&Raw Resort monogram appears over the island at night."
+    ],
+    "image": "assets/presentation-2026/page-02.png"
+  },
+  {
+    "topic": "01 / PROJECT VISION",
+    "title": "A dream you can bring back",
+    "rows": [
+      "In this Quest 3 adventure, you fall asleep in a seaside bath and fish in an ocean of clouds. When you wake up, your catch is waiting in the kitchen."
+    ],
+    "image": "assets/presentation-2026/page-03.png"
+  },
+  {
+    "topic": "01 / STORY & WORLD",
+    "title": "A quiet island with a second world",
+    "rows": [
+      "An overhead view of the resort",
+      "The resort",
+      "Our 400 × 400 metre island centres on a two-storey omakase restaurant. Players can explore the rooms at their own pace.",
+      "The dream",
+      "The bath upstairs opens onto a cloud ocean. A short fishing trip gives players a reason to come back downstairs."
+    ],
+    "image": "assets/presentation-2026/page-04.png"
+  },
+  {
+    "topic": "01 / VISUAL IDENTITY",
+    "title": "From a floor plan to Skull Island",
+    "rows": [
+      "Early floor plan",
+      "AI concept study",
+      "Unreal Engine layout",
+      "The skull silhouette gives the island a recognisable outline. We placed the restaurant beside the two lagoons and gave it a single approach from the pier."
+    ],
+    "image": "assets/presentation-2026/page-05.png"
+  },
+  {
+    "topic": "01 / ART DIRECTION",
+    "title": "How light changes from room to room",
+    "rows": [
+      "The lobby",
+      "Slender timber posts frame the sea and cast long shadows across the floor.",
+      "The dining area",
+      "Green pendant shades stand out against the warm wood of the table below.",
+      "The bath",
+      "Light bounces off white tiles until the edges of the tub almost disappear."
+    ],
+    "image": "assets/presentation-2026/page-06.png"
+  },
+  {
+    "topic": "02 / PLAYER JOURNEY",
+    "title": "From the pier to the plate",
+    "rows": [
+      "Follow the forest path, find the bath upstairs and cast a net in the clouds. The trip ends at the kitchen counter."
+    ],
+    "image": "assets/presentation-2026/page-07.png"
+  },
+  {
+    "topic": "02 / ARRIVAL",
+    "title": "The pier points towards the forest",
+    "rows": [
+      "The landing on Skull Island",
+      "First sight",
+      "Players arrive beside the fishing boat. Lanterns along the pier lead them towards the open gate.",
+      "A single path",
+      "Beyond the gate, trees narrow the view. The restaurant roof comes into sight as the path climbs out of the mist."
+    ],
+    "image": "assets/presentation-2026/page-08.png"
+  },
+  {
+    "topic": "02 / RESORT INTERIORS",
+    "title": "The lobby introduces the catch",
+    "rows": [
+      "Aquarium display",
+      "Whale skeleton in the lobby",
+      "Fish swim behind glass beside a full whale skeleton. These displays give players a first look at the creatures they will meet in the clouds."
+    ],
+    "image": "assets/presentation-2026/page-09.png"
+  },
+  {
+    "topic": "02 / DINING SPACES",
+    "title": "Two ways to sit down for dinner",
+    "rows": [
+      "The sushi counter faces the kitchen",
+      "Place settings in the private dining room",
+      "At the bar, guests can watch the chef prepare each dish. In the private room, guests face one another across a table set for a shared meal."
+    ],
+    "image": "assets/presentation-2026/page-10.png"
+  },
+  {
+    "topic": "02 / THE PORTAL",
+    "title": "The bath opens onto the sky",
+    "rows": [
+      "Steps leading up to the bathtub",
+      "Water in the tiled passage",
+      "A garden stair leads upstairs from the dining rooms. When players enter the bath, the tiled walls give way to an ocean of clouds."
+    ],
+    "image": "assets/presentation-2026/page-11.png"
+  },
+  {
+    "topic": "03 / CLOUD FISHING",
+    "title": "An ocean without water",
+    "rows": [
+      "A whale calls from somewhere in the mist. Turn towards the sound and listen as it grows louder. A silhouette comes into view."
+    ],
+    "image": "assets/presentation-2026/page-12.png"
+  },
+  {
+    "topic": "03 / FISHING EQUIPMENT",
+    "title": "Casting a net in VR",
+    "rows": [
+      "Net launcher, model preview",
+      "Net capsule, model preview",
+      "The launcher appears in the right hand only in the cloud world. Players point towards a passing fish and squeeze the trigger to cast a net."
+    ],
+    "image": "assets/presentation-2026/page-13.png"
+  },
+  {
+    "topic": "03 / SPECIES · MODEL PREVIEWS",
+    "title": "Four kinds of catch",
+    "rows": [
+      "Whale",
+      "Fish01",
+      "Fish02",
+      "Fish04",
+      "The spawner picks a species at random. If you catch two Fish01, both appear on the kitchen counter and each can become a separate portion."
+    ],
+    "image": "assets/presentation-2026/page-14.png"
+  },
+  {
+    "topic": "03 / VR INTERFACE",
+    "title": "A countdown that waits until the end",
+    "rows": [
+      "On arrival",
+      "A five-second prompt explains how to find fish by sound and cast a net.",
+      "After a catch",
+      "The total appears in the centre for one second. Another catch restarts the timer.",
+      "Final 10 seconds",
+      "Each visit lasts 40–70 seconds. The countdown appears only as the dream ends.",
+      "IN-HEADSET VIEW",
+      "Cloud fishing during the final countdown"
+    ],
+    "image": "assets/presentation-2026/page-15.png"
+  },
+  {
+    "topic": "03 / RETURNING TO THE ISLAND",
+    "title": "The catch is waiting in the kitchen",
+    "rows": [
+      "The prep island and rear counter",
+      "Two views from behind the sushi bar",
+      "Players start their first visit at the pier. When the dream ends, they wake up in the kitchen and find every fish they caught on the rear counter."
+    ],
+    "image": "assets/presentation-2026/page-16.png"
+  },
+  {
+    "topic": "04 / KITCHEN INTERACTION",
+    "title": "Both hands can carry fish",
+    "rows": [
+      "QUEST 3 CAPTURE",
+      "Picking up fish at the rear counter",
+      "Grip to pick up",
+      "Bring either hand close to a fish and squeeze Grip. Each hand keeps track of the fish it holds.",
+      "Release to drop",
+      "Let go above the pot. Gravity carries the fish into the bowl, where the station counts it as an ingredient."
+    ],
+    "image": "assets/presentation-2026/page-17.png"
+  },
+  {
+    "topic": "04 / COOKING STATION · MODEL PREVIEW",
+    "title": "A magic pot for the catch",
+    "rows": [
+      "Drop one to four fish into the pot. Reach for the button and squeeze the right trigger. A gold glow marks the half-second before the platter appears."
+    ],
+    "image": "assets/presentation-2026/page-18.png"
+  },
+  {
+    "topic": "04 / BLUEPRINT · BP_COOKINGSTATION",
+    "title": "Which fish are in the pot?",
+    "rows": [
+      "Count the fish",
+      "TryCraft checks the pot’s IngredientZone for BP_KitchenFish actors. The recipe needs one to four fish.",
+      "Keep two lists",
+      "PendingFish holds the fish to remove. PendingFishIDs holds their species, including any repeats."
+    ],
+    "image": "assets/presentation-2026/page-19.png"
+  },
+  {
+    "topic": "04 / PLATING · MODEL PREVIEWS",
+    "title": "The ingredients decide the arrangement",
+    "rows": [
+      "One portion",
+      "Two portions",
+      "Four portions",
+      "We built a separate sashimi model for each species. The plate rearranges the portions and garnish to match the catch, including repeated species."
+    ],
+    "image": "assets/presentation-2026/page-20.png"
+  },
+  {
+    "topic": "04 / BLUEPRINT · BP_SASHIMIDISH",
+    "title": "One Blueprint serves every combination",
+    "rows": [
+      "The four sashimi meshes",
+      "An order of three portions",
+      "Two Fish01 and a Whale fill three slots. The two matching portions sit at the back and the third sits in front.",
+      "Choose the mesh",
+      "The dish reads RecipeFishIDs in order. For each ID, it looks up the matching model in SashimiMeshMap and fills the next slot.",
+      "Arrange the portions",
+      "ArrangeSashimi uses Switch on Int to select a layout by portion count. Four portions use the default two-by-two layout."
+    ],
+    "image": "assets/presentation-2026/page-21.png"
+  },
+  {
+    "topic": "04 / COOKING DESIGN",
+    "title": "Why we chose a button",
+    "rows": [
+      "The pot and button at the bar",
+      "Cutaway of the collision mesh",
+      "Button and serving tray",
+      "The button lets players change their recipe after the first fish lands. A trigger press starts cooking only when the right hand is close to the button."
+    ],
+    "image": "assets/presentation-2026/page-22.png"
+  },
+  {
+    "topic": "04 / BLUEPRINT · PREPAREINVENTORY",
+    "title": "Can we fill this order?",
+    "rows": [
+      "Check a copy",
+      "For each fish in the pot, Find locates one match in a copy of the catch list. Remove Index takes that entry out of the copy.",
+      "Why duplicates matter",
+      "For two Fish01 portions, the station needs two entries. If either is missing, the original inventory stays intact."
+    ],
+    "image": "assets/presentation-2026/page-23.png"
+  },
+  {
+    "topic": "04 / BLUEPRINT · BP_COOKINGSTATION",
+    "title": "What happens during the golden glow",
+    "rows": [
+      "First, create the dish",
+      "The station passes the species IDs to a new BP_SashimiDish. If the dish is valid, the station hides it and turns on the glow.",
+      "Half a second later",
+      "The station updates the inventory and removes the fish. After a 0.5-second delay, it replaces the old plate, reveals the new one and turns off the glow."
+    ],
+    "image": "assets/presentation-2026/page-24.png"
+  },
+  {
+    "topic": "05 / CINEMATICS",
+    "title": "Opening and dream transitions",
+    "rows": [
+      "OPENING FRAME",
+      "TRANSITION FRAME",
+      "Arrival at the resort",
+      "Crossing into the dream",
+      "Leo created the opening and transition animations in Blender to connect the island and the cloud world."
+    ],
+    "image": "assets/presentation-2026/page-25.png"
+  },
+  {
+    "topic": "05 / PLAYER NAVIGATION",
+    "title": "How the island guides the player",
+    "rows": [
+      "The forest",
+      "A glimpse of the roof through the trees tells players where to head next.",
+      "The garden",
+      "The two tall stones beside the pond give players a landmark they can spot across the water.",
+      "The stairs",
+      "Daylight above the stairs draws the eye up towards the garden and the hidden bath."
+    ],
+    "image": "assets/presentation-2026/page-26.png"
+  },
+  {
+    "topic": "05 / QUEST 3 CONTROLS",
+    "title": "What the player does in each space",
+    "rows": [
+      "Explore the island",
+      "Use the thumbstick to move. Look for the restaurant roof above the trees and follow the stairs to the bath.",
+      "Fish by ear",
+      "Turn towards a call in the fog and use its volume to judge distance. Aim with the right hand and squeeze the trigger.",
+      "Make a plate",
+      "Grip with either hand to lift a fish and release it over the pot. Use the same right trigger beside the cooking button."
+    ],
+    "image": "assets/presentation-2026/page-27.png"
+  },
+  {
+    "topic": "05 / UNREAL ENGINE 5.7.4",
+    "title": "How the cloud ocean moves",
+    "rows": [
+      "Cloud cluster Blueprint",
+      "Mist spawner Blueprint",
+      "Cloud clusters vary in size and position. As players move, distant clusters return to the space ahead. Ten patches of mist drift independently so the view keeps changing."
+    ],
+    "image": "assets/presentation-2026/page-28.png"
+  },
+  {
+    "topic": "05 / FISH SPAWNER",
+    "title": "What happens after a catch?",
+    "rows": [
+      "Random species selection in the fish Blueprint",
+      "Record the catch",
+      "RegisterFishCatch adds one to the total and saves the species ID. The player sees the updated count for one second.",
+      "Bring in another fish",
+      "SpawnReplacementFish picks a new position relative to the camera. A random row from DT_FishSpecies supplies the mesh and cloud scale."
+    ],
+    "image": "assets/presentation-2026/page-29.png"
+  },
+  {
+    "topic": "05 / CROSS-LEVEL DATA",
+    "title": "What survives the trip home",
+    "rows": [
+      "Early kitchen spawner Blueprint",
+      "In the clouds",
+      "BP_RRGameInstance stores each species name in CaughtFishIDs. A second catch of the same species adds another entry.",
+      "On the island",
+      "The kitchen spawner reads the list, looks up each mesh and places the fish in rows. We can adjust the spacing to fit the counter."
+    ],
+    "image": "assets/presentation-2026/page-30.png"
+  },
+  {
+    "topic": "05 / ASSET PRODUCTION",
+    "title": "Building a resort from individual pieces",
+    "rows": [
+      "Harbour assembly",
+      "Whale display",
+      "Garden stones",
+      "We used AI-assisted modelling for custom pieces and brought in individual props from Fab. We arranged the rooms, furniture and paths in Unreal, using the whale display and harbour as landmarks."
+    ],
+    "image": "assets/presentation-2026/page-31.png"
+  },
+  {
+    "topic": "05 / COLLABORATION",
+    "title": "Two project copies, one island",
+    "rows": [
+      "HUANG Yifei (Peter)",
+      "Cloud fishing, VR interaction, the kitchen system and Blueprint integration.",
+      "ZHAO Xuehan (Leo)",
+      "Island furnishings, scene details and the opening and transition animations in Blender.",
+      "Project folders in Unreal Engine",
+      "We migrated the island assets first, keeping the newer gameplay files. Then we replaced the island map and checked that the portal still worked."
+    ],
+    "image": "assets/presentation-2026/page-32.png"
+  },
+  {
+    "topic": "06 / TESTING & REFLECTION",
+    "title": "The invisible catch",
+    "rows": [
+      "Early placement test before the spacing and physics pass",
+      "The fish were there",
+      "The portal worked, but the counter looked empty. The kitchen scale in the species table was zero.",
+      "The first visible test",
+      "Correcting the scale revealed a second problem. We adjusted the rows and added collision and gravity so the fish could settle."
+    ],
+    "image": "assets/presentation-2026/page-33.png"
+  },
+  {
+    "topic": "06 / TESTING & REFLECTION",
+    "title": "When the wrong prompt appears",
+    "rows": [
+      "A missing countdown",
+      "The timer hid its entire widget, so changing the text visibility had no effect. We kept the widget active and hid only the countdown text.",
+      "A prompt in the wrong room",
+      "The cloud instructions appeared again in the kitchen. We set them to start hidden and show only when the player enters the cloud level.",
+      "The same VR character visits both levels. Each map needs to decide which prompts belong there when the player arrives."
+    ],
+    "image": "assets/presentation-2026/page-34.png"
+  },
+  {
+    "topic": "06 / FINAL GAMEPLAY",
+    "title": "From the first cast to the finished plate",
+    "rows": [
+      "GAMEPLAY VIDEO",
+      "Quest 3 walkthrough / Bath portal, cloud fishing, kitchen return and sashimi preparation"
+    ],
+    "image": "assets/presentation-2026/page-35.png"
+  },
+  {
+    "topic": "07 / ORIGINAL ASSETS",
+    "title": "Original asset library",
+    "rows": [
+      "80 models across 13 collections, created with Codex",
+      "Cloud fishing tool",
+      "Jade cooking station",
+      "Sashimi platter",
+      "Explore the models in 3D and download FBX files and textures."
+    ],
+    "image": "assets/presentation-2026/page-36.png"
+  },
+  {
+    "topic": "Closing credits",
+    "title": "Thank you",
+    "rows": [
+      "HUANG Yifei (Peter) · ZHAO Xuehan (Leo)",
+      "Rest&Raw Resort"
+    ],
+    "image": "assets/presentation-2026/page-37.png"
+  }
+];
+const el = id => document.getElementById(id);
+const picker = el('picker'), frame = el('frame');
+slides.forEach(({title}, i) => picker.add(new Option(String(i+1).padStart(2,'0')+' / '+title, i)));
+let current;
+function show(i) {
+  current = Math.min(slides.length-1,Math.max(0,i));
+  const n = current+1, data = slides[current];
+  frame.src = data.image;
+  frame.alt = 'Slide '+n+' · '+data.title;
+  picker.selectedIndex = current;
+  el('prev').disabled = n === 1;
+  el('next').disabled = n === slides.length;
+  el('meter').style.transform = 'scaleX('+n/slides.length+')';
+  el('count').textContent = n+' / '+slides.length;
+  el('topic').textContent = data.topic;
+  el('title').textContent = data.title;
+  el('copy').replaceChildren(...data.rows.map((row,index) => {
+    const p = document.createElement('p');
+    p.textContent = row;
+    if (row.length < 52 && data.rows[index+1]?.length > 54) p.className='label';
+    return p;
+  }));
+  const destinations = {
+    1:['assets.html','Explore the asset library'],
+    2:['https://www.canva.com/d/v6znogVRIBJELQy','Open the Canva presentation'],
+    15:['playtest.html#count','See the catch counter in play'],
+    17:['playtest.html#hands','Read the grip tests'],
+    25:['https://www.canva.com/d/v6znogVRIBJELQy','Open the Canva presentation'],
+    27:['playtest.html#controls','Read the Quest 3 test'],
+    29:['playtest.html#school','Read the fish tests'],
+    35:['https://www.canva.com/d/v6znogVRIBJELQy','Open the Canva presentation'],
+    36:['assets.html','Explore all 80 models'],
+    37:['index.html#journal','Return to the journal']
+  };
+  const [url,label]=destinations[n] || ['presentation.html#p'+(n-1),'Compare the web edition'];
+  el('target').href=url;
+  el('target').textContent=label+' ↗';
+  history.replaceState(null,'','#p'+n);
+  if(n<slides.length) new Image().src=slides[n].image;
+}
+function fromHash(){show((parseInt(location.hash.slice(2),10)||1)-1)}
+fromHash();
+window.addEventListener('hashchange',fromHash);
+picker.onchange=()=>show(picker.selectedIndex);
+el('prev').onclick=()=>show(current-1);
+el('next').onclick=()=>show(current+1);
+document.addEventListener('keydown',e=>{
+ if(e.target===picker || e.altKey || e.ctrlKey || e.metaKey) return;
+ const keys={ArrowRight:current+1,ArrowLeft:current-1,Home:0,End:slides.length-1};
+ if(Object.hasOwn(keys,e.key)){e.preventDefault();show(keys[e.key])}
+});
+let x, y;
+frame.addEventListener('touchstart',e=>{x=e.touches[0].clientX;y=e.touches[0].clientY},{passive:true});
+frame.addEventListener('touchend',e=>{
+ const dx=e.changedTouches[0].clientX-x,dy=e.changedTouches[0].clientY-y;
+ if(Math.abs(dx)>55 && Math.abs(dx)>Math.abs(dy)*1.5) show(current-Math.sign(dx));
+},{passive:true});
+</script>
+</body>
+</html>

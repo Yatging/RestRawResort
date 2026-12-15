@@ -103,17 +103,23 @@ const renderJournal = (filter = "all") => {
 filterButtons.forEach((button) => {
   button.addEventListener("click", () => {
     filterButtons.forEach((item) => item.classList.toggle("is-active", item === button));
+    filterButtons.forEach((item) => item.setAttribute("aria-pressed", String(item === button)));
     renderJournal(button.dataset.filter);
   });
 });
 
-fetch("content/news.json")
+fetch("content/news.json", { cache: "no-cache" })
   .then((response) => {
     if (!response.ok) throw new Error(`Journal request failed: ${response.status}`);
     return response.json();
   })
   .then((entries) => {
     journalEntries = entries;
+    filterButtons.forEach((button) => {
+      const filter = button.dataset.filter;
+      button.hidden = filter !== "all" && !entries.some((entry) => entry.status === filter);
+      button.setAttribute("aria-pressed", String(button.classList.contains("is-active")));
+    });
     renderJournal();
   })
   .catch((error) => {

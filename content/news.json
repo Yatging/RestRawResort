@@ -1,5 +1,98 @@
 [
   {
+    "id": "final-slides-37",
+    "date": "2026-12-15",
+    "dateLabel": "15 December 2026",
+    "status": "completed",
+    "eyebrow": "SM3612 / Presentation",
+    "title": "The island, in 37 slides",
+    "summary": "Follow the route from the fishing boat to the upstairs bath, then look inside the Blueprints that turn a catch into sashimi. The presentation now includes the original asset library and a link to the Canva version.",
+    "tags": [
+      "Presentation",
+      "37 slides"
+    ],
+    "href": "slides.html",
+    "hrefLabel": "Open the presentation"
+  },
+  {
+    "id": "quest-stick-drift",
+    "date": "2026-12-15",
+    "dateLabel": "15 December 2026",
+    "status": "in-progress",
+    "eyebrow": "Quest 3 / Playtest",
+    "title": "Why does a straight push still drift right?",
+    "summary": "Pushing the left stick forwards once moved the player sideways. We corrected the axis mapping and verified all four directions in both levels. On Quest 3, forward movement still tends to veer right. We are keeping that issue open.",
+    "tags": [
+      "Movement",
+      "Quest 3"
+    ],
+    "href": "playtest.html#controls",
+    "hrefLabel": "Compare the two tests"
+  },
+  {
+    "id": "grip-189",
+    "date": "2026-12-15",
+    "dateLabel": "15 December 2026",
+    "status": "completed",
+    "eyebrow": "Interaction / Island",
+    "title": "What can I pick up?",
+    "summary": "A mug, a kitchen scale, a chopping board, even a chair. We added 51 objects to the grip system and restored 13 sushi displays. All 189 objects in the final island test passed automated pickup and release checks.",
+    "tags": [
+      "189 objects",
+      "Hand transfer"
+    ],
+    "href": "playtest.html#hands",
+    "hrefLabel": "See what changed"
+  },
+  {
+    "id": "cloud-recycle",
+    "date": "2026-12-15",
+    "dateLabel": "15 December 2026",
+    "status": "completed",
+    "eyebrow": "Cloud fishing / Playtest",
+    "title": "Ten fish, three in front of us",
+    "summary": "The first count looked right, but half the school was behind us. We reconnected the recycling event and moved replacement fish into the space ahead. At the 30-second check, eight of the ten fish were within the forward 90° arc.",
+    "tags": [
+      "Fish behaviour",
+      "Clouds",
+      "UE 5.7.4"
+    ],
+    "href": "playtest.html#school",
+    "hrefLabel": "Read the fish tests"
+  },
+  {
+    "id": "win64-xr",
+    "date": "2026-12-15",
+    "dateLabel": "15 December 2026",
+    "status": "completed",
+    "eyebrow": "Windows / Packaging",
+    "title": "A build that finished but would not open",
+    "summary": "A missing Meta XR shader stopped the game at launch. We restored three required plugins and added checks before and after packaging. The checks caught the missing files in the failed build, and the team tested a fresh build.",
+    "tags": [
+      "Win64",
+      "Meta XR",
+      "Packaging"
+    ],
+    "href": "playtest.html#build",
+    "hrefLabel": "Compare the build manifests"
+  },
+  {
+    "id": "asset-library-80",
+    "date": "2026-12-15",
+    "dateLabel": "15 December 2026",
+    "status": "completed",
+    "eyebrow": "Original assets / Downloads",
+    "title": "From a landing pier to a slice of sashimi",
+    "summary": "Our 80 original models are now online in 13 collections. Rotate the geometry, compare it with the finished renders and download FBX files and texture maps across 21 archives. The library excludes third-party assets.",
+    "tags": [
+      "3D viewer",
+      "FBX",
+      "Textures"
+    ],
+    "href": "assets.html",
+    "hrefLabel": "Browse the asset library"
+  },
+  {
     "id": "presentation-day-recovery",
     "date": "2026-12-14",
     "dateLabel": "14 December 2026",
@@ -53,7 +146,7 @@
     "dateLabel": "13 December 2026",
     "status": "completed",
     "eyebrow": "Project archive / 35 slides",
-    "title": "The final presentation",
+    "title": "The first web edition, in 35 slides",
     "summary": "The web edition pairs the original level studies with the four catch models, controller interactions, cooking logic, team credits and debugging notes.",
     "tags": [
       "SM3612",
@@ -98,47 +191,49 @@
     "id": "blender-opening-transitions",
     "date": "2026-12-12",
     "dateLabel": "12 December 2026",
-    "status": "in-progress",
+    "status": "completed",
     "eyebrow": "Team production / Animation",
-    "title": "Leo brings the opening and transitions into motion",
-    "summary": "Leo (ZHAO Xuehan) is using Blender to create the game’s opening and transition animations alongside the Unreal gameplay work. Production is in progress; completion, export and in-game integration have not yet been confirmed.",
+    "title": "An opening for the island and a passage into the dream",
+    "summary": "Leo created the opening and dream transitions in Blender. He delivered the opening as an MP4, and players can skip it to go straight to the island.",
     "tags": [
       "Blender",
-      "Animation",
-      "Collaboration"
+      "Cinematics",
+      "Opening film"
     ],
-    "href": "development-december-2026.html#animation"
+    "href": "slides.html#p25",
+    "hrefLabel": "See the cinematics slide"
   },
   {
     "id": "vr-eye-level-investigation",
     "date": "2026-12-11",
     "dateLabel": "11 December 2026 · Evening update",
-    "status": "in-progress",
+    "status": "completed",
     "eyebrow": "VR debugging / Step 43",
-    "title": "Investigating camera height and tracking origin",
-    "summary": "A low viewpoint led to a manual camera move, after which the gun was no longer visible. The review proposed a capsule-base VROrigin, a zero-relative VRCamera and headset tracking; the available origin option is Local Floor. Configuration completion and Quest 3 verification remain pending.",
+    "title": "Finding the right eye level on Quest 3",
+    "summary": "A low viewpoint made it difficult to judge where our hands should be. We used Local Floor and tested in the headset. Eye height, the view looking down and right-hand tracking all passed.",
     "tags": [
-      "VRCamera",
+      "Quest 3",
       "Local Floor",
-      "Quest 3 pending"
+      "Headset test"
     ],
-    "href": "development-december-2026.html#tracking"
+    "href": "playtest.html#controls",
+    "hrefLabel": "Read the controller test"
   },
   {
     "id": "catch-popup-in-progress",
     "date": "2026-12-11",
     "dateLabel": "11 December 2026 · Evening update",
-    "status": "in-progress",
+    "status": "completed",
     "eyebrow": "Interface / Step 41",
-    "title": "The catch popup reaches testing",
-    "summary": "The central popup now appears in Play, but testing found a fixed zero count, small size and poor contrast against clouds. The count data wire was connected; UpdateCatchCount was then found to use Set Tool Tip Text instead of Text Block SetText. The correction and visual changes still await a successful retest.",
+    "title": "The number in the clouds now changes",
+    "summary": "The first counter stayed at zero. We traced it to a tooltip update, then tested the visible count through three successive catches. The blue number appears for one second, clears from view and returns with the new total.",
     "tags": [
-      "UI redesign",
-      "In progress",
-      "Quest 3 pending"
+      "Interface",
+      "Catch count",
+      "Playtest"
     ],
-    "href": "development-december-2026.html#ui",
-    "hrefLabel": "Read the illustrated development record"
+    "href": "playtest.html#count",
+    "hrefLabel": "See the counter in play"
   },
   {
     "id": "kitchen-physics-verified",
@@ -147,11 +242,11 @@
     "status": "completed",
     "eyebrow": "Debugging / Steps 37–39.2",
     "title": "The cloud catch reaches the kitchen",
-    "summary": "Cross-map catch records now generate the corresponding fish in the kitchen. Fixing a zero KitchenScale restored visibility; size, counter placement and grid direction were adjusted. Simple Collision, physics simulation and gravity now let fish fall onto the counter, as confirmed by the creator. Grip grabbing and cooking remain unfinished.",
+    "summary": "A zero scale had made the fish invisible on the counter. We separated kitchen and cloud scales, spaced the rows and gave all four models collision and gravity. The fish could finally settle on the worktop, ready for the two-handed cooking tests.",
     "tags": [
-      "Persistence",
-      "KitchenScale fix",
-      "Physics"
+      "Physics",
+      "Kitchen",
+      "Scale"
     ],
     "href": "development-december-2026.html#kitchen",
     "hrefLabel": "Read the illustrated development record"
@@ -176,17 +271,17 @@
     "id": "quest-and-kitchen-next",
     "date": "2026-12-11",
     "dateLabel": "11 December 2026",
-    "status": "planned",
-    "eyebrow": "Next session / Interaction & validation",
-    "title": "Return to the kitchen, then test in VR",
-    "summary": "Next: finish the popup, inspect TP_CloudReturn / ReturningFromCloud for a kitchen return point, verify launcher and hand tracking on Quest 3, complete two-handed Grip interactions and cooking, then run final tests and package. The camera-lock symptom in ordinary Play remains unresolved.",
+    "status": "completed",
+    "eyebrow": "Interaction / Kitchen and VR tests",
+    "title": "Back from the bath, straight to the kitchen",
+    "summary": "The first visit starts at the pier. After the dream, the player returns to the kitchen with a fish for every catch. Either hand can lift an ingredient and the right trigger starts cooking by the pot. We tested the return, the controls and the Windows build.",
     "tags": [
-      "Return point",
-      "VR Preview",
-      "Grab & cook"
+      "Kitchen return",
+      "Grip",
+      "Cooking"
     ],
-    "href": "development-december-2026.html#next",
-    "hrefLabel": "Read the illustrated development record"
+    "href": "final.html#kitchen",
+    "hrefLabel": "Follow a catch to the plate"
   },
   {
     "id": "four-species-catch-records",
@@ -195,11 +290,11 @@
     "status": "completed",
     "eyebrow": "Fish systems / Steps 35–38",
     "title": "Four species and a record of every catch",
-    "summary": "Random generation passed testing for Whale, Fish01, Fish02 and Fish04; Fish03 was removed after model problems. CaughtFishIDs and the kitchen actor/spawner Blueprints were built, with kitchen runtime verification deferred until 11 December. New launcher and net-projectile assets were prepared, and launcher model replacement was confirmed.",
+    "summary": "Whale, Fish01, Fish02 and Fish04 entered the random selection pool. The catch list keeps a separate entry for each fish, including repeats. The kitchen spawner used those entries in the next day’s test.",
     "tags": [
-      "Data Table",
-      "Random spawning",
-      "Blueprints"
+      "Fish species",
+      "Blueprints",
+      "Inventory"
     ],
     "href": "development-december-2026.html#fish",
     "hrefLabel": "Read the illustrated development record"
@@ -299,27 +394,29 @@
     "dateLabel": "Before 4 November 2026",
     "status": "completed",
     "eyebrow": "Spatial audio",
-    "title": "Spatial fish-audio interface prepared",
-    "summary": "A reusable 3D audio and attenuation interface was added to the fish system before 4 November. Final listen-and-locate playback has not been verified in the technical report.",
+    "title": "Listening for a whale in the mist",
+    "summary": "Each fish can play a call from its position in the cloud world. The volume changes with distance, giving the player a way to follow a fish before its silhouette comes into view.",
     "tags": [
-      "3D Audio",
-      "Components",
-      "Gameplay"
-    ]
+      "Spatial audio",
+      "Cloud fishing"
+    ],
+    "href": "slides.html#p12",
+    "hrefLabel": "Explore fishing by ear"
   },
   {
     "id": "resort-interior-polish",
     "date": null,
-    "dateLabel": "In progress · as of 8 November 2026",
-    "status": "planned",
+    "dateLabel": "First documented 8 November 2026",
+    "status": "completed",
     "eyebrow": "Environment refinement",
-    "title": "Refining the lobby and upper floor",
-    "summary": "The latest report shows the lobby and second-floor areas under construction, with the stair route established and the earlier garden concept replaced by a pond landscape. Final furnishing and visual comparison tests are still to be verified.",
+    "title": "From a greybox to a furnished resort",
+    "summary": "The aquarium and whale skeleton mark the lobby. Beyond it, place settings distinguish the counter from the private dining room. The stair beside the pond leads upstairs to the tiled bath. The final slides show the rooms along that route.",
     "tags": [
-      "Interior",
-      "2F",
-      "Iteration"
+      "Lobby",
+      "Dining room",
+      "Upstairs bath"
     ],
-    "href": "documentation.html#architecture"
+    "href": "slides.html#p9",
+    "hrefLabel": "Tour the finished interiors"
   }
 ]
