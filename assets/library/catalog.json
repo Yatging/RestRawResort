@@ -1,0 +1,1207 @@
+{
+ "catalog": [
+  {
+   "key": "harbor",
+   "title": "The landing pier",
+   "category": "Architecture",
+   "description": "The full harbor in one piece, from the mooring posts to the open pavilion.",
+   "models": [
+    "SM_Harbor_Complete"
+   ],
+   "archives": [
+    {
+     "file": "RestRaw-harbor.zip",
+     "size": 41279402,
+     "models": [
+      "SM_Harbor_Complete"
+     ],
+     "textures": 36,
+     "sha256": "d842f0c0053927c47c0024375a9876a45f4cc2fcee8e75fc40886ac3d59fd51e",
+     "label": "Download pack"
+    }
+   ],
+   "images": [
+    "harbor-0.webp",
+    "harbor-1.webp"
+   ]
+  },
+  {
+   "key": "station",
+   "title": "Jade cooking station",
+   "category": "Kitchen",
+   "description": "A lidded vessel with a glowing rim, a brass plaque, a button and a serving tray. Includes a separate collision FBX.",
+   "models": [
+    "SM_RRMagicPot",
+    "SM_RRCraftButton",
+    "SM_RRLogoPlaque",
+    "SM_RRMagicPotGlow",
+    "SM_RRMagicPotLid",
+    "SM_RROutputTray"
+   ],
+   "archives": [
+    {
+     "file": "RestRaw-station.zip",
+     "size": 2571024,
+     "models": [
+      "SM_RRCraftButton",
+      "SM_RRLogoPlaque",
+      "SM_RRMagicPot",
+      "SM_RRMagicPotGlow",
+      "SM_RRMagicPotLid",
+      "SM_RROutputTray"
+     ],
+     "textures": 3,
+     "sha256": "98501aed953949d24ab488ab60763f2d7ee38dec185c632cd31c1e3e353e3996",
+     "label": "Download pack"
+    }
+   ],
+   "images": [
+    "station-0.webp",
+    "station-7.webp",
+    "station-8.webp",
+    "station-1.webp",
+    "station-3.webp",
+    "station-4.webp",
+    "station-6.webp"
+   ]
+  },
+  {
+   "key": "whale",
+   "title": "Whale skeleton",
+   "category": "Interiors",
+   "description": "The lobby display as a single model, plus the skeleton and its stand as separate pieces.",
+   "models": [
+    "SM_WhaleDisplay_Complete",
+    "SM_WhaleSkeleton_Only",
+    "SM_WhaleStand_Only"
+   ],
+   "archives": [
+    {
+     "file": "RestRaw-whale.zip",
+     "size": 83014961,
+     "models": [
+      "SM_WhaleDisplay_Complete",
+      "SM_WhaleSkeleton_Only",
+      "SM_WhaleStand_Only"
+     ],
+     "textures": 28,
+     "sha256": "ec695c3a94ef4b9df90f01a70ae1400656edeaabac9e56de77053093fe134d38",
+     "label": "Download pack"
+    }
+   ],
+   "images": [
+    "whale-1.webp",
+    "whale-3.webp",
+    "whale-4.webp",
+    "whale-2.webp",
+    "whale-5.webp",
+    "whale-0.webp"
+   ]
+  },
+  {
+   "key": "garden",
+   "title": "Two island gardens",
+   "category": "Landscape",
+   "description": "A moon bridge and a dry garden of raked sand. Extract the shared surface maps alongside either garden. Height maps are optional.",
+   "models": [
+    "SM_ChineseGarden_Complete",
+    "SM_Karesansui_Complete"
+   ],
+   "archives": [
+    {
+     "file": "RestRaw-bridge.zip",
+     "size": 39437314,
+     "models": [
+      "SM_ChineseGarden_Complete"
+     ],
+     "textures": 0,
+     "sha256": "2f13a36537b3ccc6d1efe991cf11909562c63f89a5f33f351ab8e386e2387038",
+     "label": "Moon bridge garden"
+    },
+    {
+     "file": "RestRaw-sand.zip",
+     "size": 64804035,
+     "models": [
+      "SM_Karesansui_Complete"
+     ],
+     "textures": 0,
+     "sha256": "7264e366da3d6db08d099fdbe9ee318e67438767898b066049fc6a1a3d9416e8",
+     "label": "Dry garden"
+    },
+    {
+     "file": "RestRaw-garden-surfaces.zip",
+     "size": 63310038,
+     "models": [],
+     "textures": 57,
+     "sha256": "ea29e885c7a3cfd396414b9a55cc950f37be3c3ce63a353af949e582cc7fc883",
+     "label": "Shared surface maps"
+    },
+    {
+     "file": "RestRaw-garden-heights.zip",
+     "size": 41171439,
+     "models": [],
+     "textures": 19,
+     "sha256": "a23a88d433d62e8df65870173e2dcf1011cb529f4a442d7f7ce0b0b7e1cef221",
+     "label": "Height maps"
+    }
+   ],
+   "images": [
+    "garden-0.webp",
+    "garden-1.webp",
+    "garden-4.webp",
+    "garden-2.webp",
+    "garden-3.webp",
+    "garden-5.webp"
+   ]
+  },
+  {
+   "key": "launcher",
+   "title": "Cloud fishing net",
+   "category": "Fishing",
+   "description": "The handheld cloud fishing tool, with a jade ring and a gold inlay.",
+   "models": [
+    "SM_NetLauncher"
+   ],
+   "archives": [
+    {
+     "file": "RestRaw-launcher.zip",
+     "size": 957662,
+     "models": [
+      "SM_NetLauncher"
+     ],
+     "textures": 4,
+     "sha256": "53fe43580999cc46ddc36480affadfcc94842279372e6f86cbdb71c6ffebb3f4",
+     "label": "Download pack"
+    }
+   ],
+   "images": [
+    "launcher-0.webp",
+    "launcher-1.webp",
+    "launcher-2.webp",
+    "launcher-3.webp"
+   ]
+  },
+  {
+   "key": "net",
+   "title": "Flying net",
+   "category": "Fishing",
+   "description": "The small net in flight, shown separately and alongside the handheld tool for scale.",
+   "models": [
+    "SM_NetProjectile"
+   ],
+   "archives": [
+    {
+     "file": "RestRaw-net.zip",
+     "size": 872345,
+     "models": [
+      "SM_NetProjectile"
+     ],
+     "textures": 4,
+     "sha256": "f8ae1b7cd4a4e48cbb4aa0ff1180edad9ab801e24def855c9bc59930b8bfb2e6",
+     "label": "Download pack"
+    }
+   ],
+   "images": [
+    "net-0.webp",
+    "net-4.webp",
+    "net-1.webp",
+    "net-2.webp",
+    "net-3.webp"
+   ]
+  },
+  {
+   "key": "sashimi",
+   "title": "Sashimi service",
+   "category": "Kitchen",
+   "description": "Four cuts, a plate and a garnish. Arrange the pieces to match the catch.",
+   "models": [
+    "SM_Sashimi_Whale",
+    "SM_Sashimi_01",
+    "SM_Sashimi_02",
+    "SM_Sashimi_04",
+    "SM_SashimiGarnish",
+    "SM_SashimiPlate"
+   ],
+   "archives": [
+    {
+     "file": "RestRaw-sashimi.zip",
+     "size": 1336899,
+     "models": [
+      "SM_Sashimi_01",
+      "SM_Sashimi_02",
+      "SM_Sashimi_04",
+      "SM_Sashimi_Whale",
+      "SM_SashimiGarnish",
+      "SM_SashimiPlate"
+     ],
+     "textures": 3,
+     "sha256": "1e23414a1a0620de54f62b4cf5f4dee761ea75961ad624916a1fd8b4b3cd2a71",
+     "label": "Download pack"
+    }
+   ],
+   "images": [
+    "sashimi-3.webp",
+    "sashimi-0.webp",
+    "sashimi-1.webp",
+    "sashimi-2.webp"
+   ]
+  },
+  {
+   "key": "hotel",
+   "title": "House collection",
+   "category": "Interiors",
+   "description": "Tableware, signs, woven runners and the resort emblem, each in its own file.",
+   "models": [
+    "SM_RR_SakeBottle_24cm",
+    "SM_RR_ChefKnife_33cm",
+    "SM_RR_ChopstickPair_24cm",
+    "SM_RR_ChopstickRest_Fish",
+    "SM_RR_CloudNotice_30x20",
+    "SM_RR_CorridorRunner_300x90",
+    "SM_RR_DinnerPlate_28cm",
+    "SM_RR_EntryRug_200x120",
+    "SM_RR_RiceBowl_14cm",
+    "SM_RR_RoomPlaque_201",
+    "SM_RR_SakeCup_6cm",
+    "SM_RR_ServingTray_50cm",
+    "SM_RR_SidePlate_20cm",
+    "SM_RR_SushiBoard_45cm",
+    "SM_RR_TableReserved",
+    "SM_RR_WallLogo_Round_60cm",
+    "SM_RR_WayfindingSign"
+   ],
+   "archives": [
+    {
+     "file": "RestRaw-hotel.zip",
+     "size": 1172503,
+     "models": [
+      "SM_RR_ChefKnife_33cm",
+      "SM_RR_ChopstickPair_24cm",
+      "SM_RR_ChopstickRest_Fish",
+      "SM_RR_CloudNotice_30x20",
+      "SM_RR_CorridorRunner_300x90",
+      "SM_RR_DinnerPlate_28cm",
+      "SM_RR_EntryRug_200x120",
+      "SM_RR_RiceBowl_14cm",
+      "SM_RR_RoomPlaque_201",
+      "SM_RR_SakeBottle_24cm",
+      "SM_RR_SakeCup_6cm",
+      "SM_RR_ServingTray_50cm",
+      "SM_RR_SidePlate_20cm",
+      "SM_RR_SushiBoard_45cm",
+      "SM_RR_TableReserved",
+      "SM_RR_WallLogo_Round_60cm",
+      "SM_RR_WayfindingSign"
+     ],
+     "textures": 16,
+     "sha256": "bff17b6c5f8d6ad56e3c3dffd6d6a480e3ba4178ea175403c550b65848ad187e",
+     "label": "Download pack"
+    }
+   ],
+   "images": [
+    "hotel-0.webp",
+    "hotel-1.webp"
+   ]
+  },
+  {
+   "key": "beacon",
+   "title": "The lighthouse",
+   "category": "Architecture",
+   "description": "A walkable tower with winding stairs and a lantern room. Height maps are available separately.",
+   "models": [
+    "SM_Lighthouse_Complete"
+   ],
+   "archives": [
+    {
+     "file": "RestRaw-beacon.zip",
+     "size": 68888988,
+     "models": [
+      "SM_Lighthouse_Complete"
+     ],
+     "textures": 48,
+     "sha256": "54d33fdfb869c4dafede4d1b43d6e848c40dc2926f21d7a70cd9f278ac03a988",
+     "label": "Lighthouse & surfaces"
+    },
+    {
+     "file": "RestRaw-beacon-heights.zip",
+     "size": 25933049,
+     "models": [],
+     "textures": 16,
+     "sha256": "42fe92785ef545ddca18a483b35bccc276d72dd47a40fd5b14ed4c1e40b54a3e",
+     "label": "Height maps"
+    }
+   ],
+   "images": [
+    "beacon-2.webp",
+    "beacon-3.webp",
+    "beacon-4.webp",
+    "beacon-5.webp",
+    "beacon-0.webp",
+    "beacon-1.webp"
+   ]
+  },
+  {
+   "key": "dock",
+   "title": "Harbor building kit",
+   "category": "Architecture",
+   "description": "Build a pier from deck sections, rails, lamps and moorings. Includes a complete enterable hut.",
+   "models": [
+    "SM_Hut_Enterable_8x8",
+    "SM_Dock_Deck_4x4",
+    "SM_Dock_Deck_8x4",
+    "SM_Dock_EdgeBeam_4m",
+    "SM_Dock_Pile_6m",
+    "SM_Dock_Platform_8x8",
+    "SM_Dock_Railing_4m",
+    "SM_Dock_Ramp_4x4_Rise1m",
+    "SM_Dock_Stairs_4x2_Rise1m",
+    "SM_Harbor_Banner_6m",
+    "SM_Harbor_Sign_PORT_3m",
+    "SM_Hut_CeilingBeam_8m",
+    "SM_Hut_CornerPost_4m",
+    "SM_Hut_DoorLeaf_1p25m",
+    "SM_Hut_Floor_8x8",
+    "SM_Hut_Roof_10p4x9p6",
+    "SM_Hut_WallDoor_8m",
+    "SM_Hut_WallSolid_8m",
+    "SM_Hut_WallWindow_8m",
+    "SM_Interior_Bench_2m",
+    "SM_Interior_Counter_3m",
+    "SM_Lantern_Post_3m",
+    "SM_Lantern_Wall_0p6m",
+    "SM_Mooring_Bollard_0p7m",
+    "SM_Prop_Barrel_0p9m",
+    "SM_Prop_Crate_1p1m"
+   ],
+   "archives": [
+    {
+     "file": "RestRaw-dock.zip",
+     "size": 43377134,
+     "models": [
+      "SM_Dock_Deck_4x4",
+      "SM_Dock_Deck_8x4",
+      "SM_Dock_EdgeBeam_4m",
+      "SM_Dock_Pile_6m",
+      "SM_Dock_Platform_8x8",
+      "SM_Dock_Railing_4m",
+      "SM_Dock_Ramp_4x4_Rise1m",
+      "SM_Dock_Stairs_4x2_Rise1m",
+      "SM_Harbor_Banner_6m",
+      "SM_Harbor_Sign_PORT_3m",
+      "SM_Hut_CeilingBeam_8m",
+      "SM_Hut_CornerPost_4m",
+      "SM_Hut_DoorLeaf_1p25m",
+      "SM_Hut_Enterable_8x8",
+      "SM_Hut_Floor_8x8",
+      "SM_Hut_Roof_10p4x9p6",
+      "SM_Hut_WallDoor_8m",
+      "SM_Hut_WallSolid_8m",
+      "SM_Hut_WallWindow_8m",
+      "SM_Interior_Bench_2m",
+      "SM_Interior_Counter_3m",
+      "SM_Lantern_Post_3m",
+      "SM_Lantern_Wall_0p6m",
+      "SM_Mooring_Bollard_0p7m",
+      "SM_Prop_Barrel_0p9m",
+      "SM_Prop_Crate_1p1m"
+     ],
+     "textures": 36,
+     "sha256": "d21de96a35762034737d5e71ea076a634516370f602875cc2b4ac9be428156d2",
+     "label": "Download pack"
+    }
+   ],
+   "images": [
+    "dock-1.webp",
+    "dock-0.webp",
+    "dock-3.webp",
+    "dock-2.webp"
+   ]
+  },
+  {
+   "key": "roofs",
+   "title": "Roofs & corridors",
+   "category": "Architecture",
+   "description": "Tile roofs, pavilion caps and covered walkways for joining the resort buildings.",
+   "models": [
+    "SM_Roof_Main_40x28",
+    "SM_Corridor_Cross_8x8",
+    "SM_Corridor_EndHip_4x8",
+    "SM_Corridor_Straight_8x8",
+    "SM_Roof_Entry_16x10",
+    "SM_Roof_Gable_24x14",
+    "SM_Roof_Pavilion_12x12",
+    "SM_Roof_Pavilion_18x18",
+    "SM_Roof_Upper_28x18",
+    "SM_Roof_Wing_24x14"
+   ],
+   "archives": [
+    {
+     "file": "RestRaw-roofs.zip",
+     "size": 65593330,
+     "models": [
+      "SM_Corridor_Cross_8x8",
+      "SM_Corridor_EndHip_4x8",
+      "SM_Corridor_Straight_8x8",
+      "SM_Roof_Entry_16x10",
+      "SM_Roof_Gable_24x14",
+      "SM_Roof_Main_40x28",
+      "SM_Roof_Pavilion_12x12",
+      "SM_Roof_Pavilion_18x18",
+      "SM_Roof_Upper_28x18",
+      "SM_Roof_Wing_24x14"
+     ],
+     "textures": 12,
+     "sha256": "c52d818f759431ebb0ced3c46a5722195faaf3d951836f31b25fabe27dab7303",
+     "label": "Download pack"
+    }
+   ],
+   "images": [
+    "roofs-0.webp",
+    "roofs-1.webp"
+   ]
+  },
+  {
+   "key": "rocks",
+   "title": "Taihu stones",
+   "category": "Landscape",
+   "description": "Four pierced stones for the shoreline, from Cloud Gate to Reclining Wave.",
+   "models": [
+    "SM_Taihu_01_CloudGate",
+    "SM_Taihu_02_SlenderPeak",
+    "SM_Taihu_03_LinglongScreen",
+    "SM_Taihu_04_RecliningWave"
+   ],
+   "archives": [
+    {
+     "file": "RestRaw-cloudgate.zip",
+     "size": 25694832,
+     "models": [
+      "SM_Taihu_01_CloudGate"
+     ],
+     "textures": 5,
+     "sha256": "1e6c0e4a7865c393b15cc7e4ad5f0a494ecccb62ed29a21fba4a9f813277c343",
+     "label": "Cloud Gate"
+    },
+    {
+     "file": "RestRaw-slenderpeak.zip",
+     "size": 24245989,
+     "models": [
+      "SM_Taihu_02_SlenderPeak"
+     ],
+     "textures": 5,
+     "sha256": "dc92e4f2ae31ce521e4dc7926fb7eaf2b26ca004cf24f3f1057d5b58d1f1f695",
+     "label": "Slender Peak"
+    },
+    {
+     "file": "RestRaw-linglongscreen.zip",
+     "size": 25318399,
+     "models": [
+      "SM_Taihu_03_LinglongScreen"
+     ],
+     "textures": 5,
+     "sha256": "0f6f9f9e836d18617b8b020230ab318dc4f38900b15cb36c54cf8b4f8bb94f0f",
+     "label": "Linglong Screen"
+    },
+    {
+     "file": "RestRaw-recliningwave.zip",
+     "size": 23982931,
+     "models": [
+      "SM_Taihu_04_RecliningWave"
+     ],
+     "textures": 5,
+     "sha256": "c3b078dcfbb7726f20a51373b1924ebb2b0ce82e8a8b36d8b7546a3d1547069e",
+     "label": "Reclining Wave"
+    }
+   ],
+   "images": [
+    "rocks-1.webp",
+    "rocks-0.webp",
+    "rocks-4.webp",
+    "rocks-6.webp",
+    "rocks-9.webp",
+    "rocks-3.webp"
+   ]
+  },
+  {
+   "key": "peaks",
+   "title": "Sculpted peaks",
+   "category": "Landscape",
+   "description": "Two larger Taihu formations with deep channels and eroded arches.",
+   "models": [
+    "SM_Taihu_05_SpiralPeak",
+    "SM_Taihu_06_DragonRidge"
+   ],
+   "archives": [
+    {
+     "file": "RestRaw-spiralpeak.zip",
+     "size": 77601187,
+     "models": [
+      "SM_Taihu_05_SpiralPeak"
+     ],
+     "textures": 5,
+     "sha256": "a4fb57dbf935f0488bb7dc8f5589983f5a5490b1907505b5fc8ab828868dcbd5",
+     "label": "Spiral Peak"
+    },
+    {
+     "file": "RestRaw-dragonridge.zip",
+     "size": 86207768,
+     "models": [
+      "SM_Taihu_06_DragonRidge"
+     ],
+     "textures": 5,
+     "sha256": "e23c1f50c2c92500588966bf664cc4b23a8afa48363c7ed0b38293e144daadc4",
+     "label": "Dragon Ridge"
+    }
+   ],
+   "images": [
+    "peaks-1.webp",
+    "peaks-0.webp",
+    "peaks-4.webp",
+    "peaks-3.webp",
+    "peaks-6.webp"
+   ]
+  }
+ ],
+ "geo": {
+  "SM_NetProjectile": [
+   3888,
+   [
+    0.045,
+    0.023,
+    0.024
+   ]
+  ],
+  "SM_NetLauncher": [
+   7320,
+   [
+    0.3,
+    0.074,
+    0.154
+   ]
+  ],
+  "SM_RR_ChefKnife_33cm": [
+   560,
+   [
+    0.33,
+    0.023,
+    0.044
+   ]
+  ],
+  "SM_RR_ChopstickPair_24cm": [
+   192,
+   [
+    0.244,
+    0.023,
+    0.007
+   ]
+  ],
+  "SM_RR_ChopstickRest_Fish": [
+   1356,
+   [
+    0.065,
+    0.024,
+    0.016
+   ]
+  ],
+  "SM_RR_CloudNotice_30x20": [
+   334,
+   [
+    0.3,
+    0.014,
+    0.2
+   ]
+  ],
+  "SM_RR_CorridorRunner_300x90": [
+   140,
+   [
+    3,
+    0.9,
+    0.01
+   ]
+  ],
+  "SM_RR_DinnerPlate_28cm": [
+   1554,
+   [
+    0.279,
+    0.278,
+    0.028
+   ]
+  ],
+  "SM_RR_EntryRug_200x120": [
+   140,
+   [
+    2,
+    1.2,
+    0.012
+   ]
+  ],
+  "SM_RR_RiceBowl_14cm": [
+   1422,
+   [
+    0.14,
+    0.138,
+    0.06
+   ]
+  ],
+  "SM_RR_RoomPlaque_201": [
+   142,
+   [
+    0.25,
+    0.01,
+    0.1
+   ]
+  ],
+  "SM_RR_SakeBottle_24cm": [
+   2504,
+   [
+    0.12,
+    0.12,
+    0.24
+   ]
+  ],
+  "SM_RR_SakeCup_6cm": [
+   1264,
+   [
+    0.06,
+    0.06,
+    0.04
+   ]
+  ],
+  "SM_RR_ServingTray_50cm": [
+   700,
+   [
+    0.5,
+    0.32,
+    0.04
+   ]
+  ],
+  "SM_RR_SidePlate_20cm": [
+   1392,
+   [
+    0.199,
+    0.198,
+    0.022
+   ]
+  ],
+  "SM_RR_SushiBoard_45cm": [
+   560,
+   [
+    0.45,
+    0.22,
+    0.037
+   ]
+  ],
+  "SM_RR_TableReserved": [
+   282,
+   [
+    0.18,
+    0.08,
+    0.12
+   ]
+  ],
+  "SM_RR_WallLogo_Round_60cm": [
+   514,
+   [
+    0.616,
+    0.034,
+    0.616
+   ]
+  ],
+  "SM_RR_WayfindingSign": [
+   422,
+   [
+    0.66,
+    0.2,
+    1
+   ]
+  ],
+  "SM_Sashimi_01": [
+   576,
+   [
+    0.104,
+    0.077,
+    0.011
+   ]
+  ],
+  "SM_Sashimi_02": [
+   576,
+   [
+    0.103,
+    0.067,
+    0.011
+   ]
+  ],
+  "SM_Sashimi_04": [
+   576,
+   [
+    0.103,
+    0.074,
+    0.011
+   ]
+  ],
+  "SM_Sashimi_Whale": [
+   576,
+   [
+    0.103,
+    0.07,
+    0.011
+   ]
+  ],
+  "SM_SashimiGarnish": [
+   1240,
+   [
+    0.074,
+    0.05,
+    0.013
+   ]
+  ],
+  "SM_SashimiPlate": [
+   672,
+   [
+    0.35,
+    0.25,
+    0.016
+   ]
+  ],
+  "SM_RRCraftButton": [
+   864,
+   [
+    0.117,
+    0.117,
+    0.027
+   ]
+  ],
+  "SM_RRLogoPlaque": [
+   768,
+   [
+    0.13,
+    0.018,
+    0.13
+   ]
+  ],
+  "SM_RRMagicPot": [
+   4864,
+   [
+    0.68,
+    0.68,
+    0.326
+   ]
+  ],
+  "SM_RRMagicPotGlow": [
+   800,
+   [
+    0.539,
+    0.539,
+    0.006
+   ]
+  ],
+  "SM_RRMagicPotLid": [
+   960,
+   [
+    0.613,
+    0.613,
+    0.113
+   ]
+  ],
+  "SM_RROutputTray": [
+   672,
+   [
+    0.4,
+    0.3,
+    0.022
+   ]
+  ],
+  "SM_Taihu_04_RecliningWave": [
+   44746,
+   [
+    5.04,
+    1.816,
+    1.666
+   ]
+  ],
+  "SM_Taihu_02_SlenderPeak": [
+   37180,
+   [
+    2.105,
+    1.471,
+    4.31
+   ]
+  ],
+  "SM_Taihu_03_LinglongScreen": [
+   52586,
+   [
+    3.662,
+    1.559,
+    3.551
+   ]
+  ],
+  "SM_Taihu_01_CloudGate": [
+   61002,
+   [
+    4.574,
+    1.64,
+    3.997
+   ]
+  ],
+  "SM_ChineseGarden_Complete": [
+   58276,
+   [
+    19.944,
+    20.156,
+    6.186
+   ]
+  ],
+  "SM_Harbor_Complete": [
+   92132,
+   [
+    28.62,
+    40.22,
+    13.431
+   ]
+  ],
+  "SM_Dock_Deck_4x4": [
+   932,
+   [
+    4,
+    4,
+    0.562
+   ]
+  ],
+  "SM_Dock_Deck_8x4": [
+   932,
+   [
+    8,
+    4,
+    0.562
+   ]
+  ],
+  "SM_Dock_EdgeBeam_4m": [
+   12,
+   [
+    4,
+    0.18,
+    0.46
+   ]
+  ],
+  "SM_Dock_Pile_6m": [
+   176,
+   [
+    0.44,
+    0.44,
+    6.29
+   ]
+  ],
+  "SM_Dock_Platform_8x8": [
+   1764,
+   [
+    8,
+    8,
+    0.562
+   ]
+  ],
+  "SM_Dock_Railing_4m": [
+   108,
+   [
+    4.15,
+    0.15,
+    1.28
+   ]
+  ],
+  "SM_Dock_Ramp_4x4_Rise1m": [
+   336,
+   [
+    4,
+    4,
+    2.58
+   ]
+  ],
+  "SM_Dock_Stairs_4x2_Rise1m": [
+   84,
+   [
+    4,
+    2,
+    1.24
+   ]
+  ],
+  "SM_Harbor_Banner_6m": [
+   1544,
+   [
+    2.8,
+    0.24,
+    5.8
+   ]
+  ],
+  "SM_Harbor_Sign_PORT_3m": [
+   336,
+   [
+    3.2,
+    0.22,
+    0.85
+   ]
+  ],
+  "SM_Hut_CeilingBeam_8m": [
+   12,
+   [
+    8,
+    0.26,
+    0.32
+   ]
+  ],
+  "SM_Hut_CornerPost_4m": [
+   48,
+   [
+    0.38,
+    0.38,
+    3.9
+   ]
+  ],
+  "SM_Hut_DoorLeaf_1p25m": [
+   128,
+   [
+    1.25,
+    0.255,
+    2.78
+   ]
+  ],
+  "SM_Hut_Enterable_8x8": [
+   45508,
+   [
+    11.811,
+    11.011,
+    8.941
+   ]
+  ],
+  "SM_Hut_Floor_8x8": [
+   1764,
+   [
+    8,
+    8,
+    0.562
+   ]
+  ],
+  "SM_Hut_Roof_10p4x9p6": [
+   40548,
+   [
+    11.811,
+    11.011,
+    5.271
+   ]
+  ],
+  "SM_Hut_WallDoor_8m": [
+   444,
+   [
+    8,
+    0.38,
+    3.8
+   ]
+  ],
+  "SM_Hut_WallSolid_8m": [
+   372,
+   [
+    8,
+    0.34,
+    3.8
+   ]
+  ],
+  "SM_Hut_WallWindow_8m": [
+   588,
+   [
+    8,
+    0.38,
+    3.8
+   ]
+  ],
+  "SM_Interior_Bench_2m": [
+   48,
+   [
+    2,
+    0.525,
+    1.085
+   ]
+  ],
+  "SM_Interior_Counter_3m": [
+   72,
+   [
+    3,
+    0.72,
+    1.09
+   ]
+  ],
+  "SM_Lantern_Post_3m": [
+   96,
+   [
+    0.95,
+    0.48,
+    2.9
+   ]
+  ],
+  "SM_Lantern_Wall_0p6m": [
+   108,
+   [
+    0.59,
+    0.84,
+    0.8
+   ]
+  ],
+  "SM_Mooring_Bollard_0p7m": [
+   100,
+   [
+    0.58,
+    0.5,
+    0.66
+   ]
+  ],
+  "SM_Prop_Barrel_0p9m": [
+   396,
+   [
+    0.908,
+    0.908,
+    1.1
+   ]
+  ],
+  "SM_Prop_Crate_1p1m": [
+   360,
+   [
+    1.169,
+    1.23,
+    1.132
+   ]
+  ],
+  "SM_Karesansui_Complete": [
+   237740,
+   [
+    19.944,
+    20.162,
+    5.624
+   ]
+  ],
+  "SM_Corridor_Cross_8x8": [
+   33936,
+   [
+    8.127,
+    8.127,
+    3.192
+   ]
+  ],
+  "SM_Corridor_EndHip_4x8": [
+   20612,
+   [
+    4.826,
+    9.411,
+    3.993
+   ]
+  ],
+  "SM_Corridor_Straight_8x8": [
+   19624,
+   [
+    8.14,
+    8.48,
+    4
+   ]
+  ],
+  "SM_Roof_Entry_16x10": [
+   49084,
+   [
+    17.411,
+    11.411,
+    6.871
+   ]
+  ],
+  "SM_Roof_Gable_24x14": [
+   60568,
+   [
+    25.354,
+    15.005,
+    7.719
+   ]
+  ],
+  "SM_Roof_Main_40x28": [
+   169052,
+   [
+    41.411,
+    29.411,
+    11.471
+   ]
+  ],
+  "SM_Roof_Pavilion_12x12": [
+   44000,
+   [
+    13.411,
+    13.411,
+    6.61
+   ]
+  ],
+  "SM_Roof_Pavilion_18x18": [
+   69408,
+   [
+    19.411,
+    19.411,
+    8.81
+   ]
+  ],
+  "SM_Roof_Upper_28x18": [
+   94864,
+   [
+    29.411,
+    19.411,
+    9.071
+   ]
+  ],
+  "SM_Roof_Wing_24x14": [
+   73424,
+   [
+    25.411,
+    15.411,
+    7.971
+   ]
+  ],
+  "SM_Lighthouse_Complete": [
+   90556,
+   [
+    8.011,
+    8.011,
+    12.711
+   ]
+  ],
+  "SM_Taihu_05_SpiralPeak": [
+   210990,
+   [
+    3.139,
+    2.255,
+    6.251
+   ]
+  ],
+  "SM_WhaleDisplay_Complete": [
+   80696,
+   [
+    4.48,
+    2.26,
+    2.041
+   ]
+  ],
+  "SM_WhaleSkeleton_Only": [
+   74884,
+   [
+    4.039,
+    2.158,
+    1.014
+   ]
+  ],
+  "SM_WhaleStand_Only": [
+   5812,
+   [
+    4.48,
+    2.26,
+    1.809
+   ]
+  ],
+  "SM_Taihu_06_DragonRidge": [
+   306632,
+   [
+    6.979,
+    2.869,
+    4.321
+   ]
+  ]
+ }
+}
